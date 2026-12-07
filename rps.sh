@@ -1,8 +1,5 @@
 #bin/bash
-
-choices=("Rock" "Paper" "Scissors")
-
-
+#this is to give the players an almosted animated feel to the introduction.
 echo 'Welcome to...'
 sleep 1
 echo 'Rock'
@@ -18,13 +15,13 @@ computer_score=0
 tie_score=0
 
 while true; do
-
+#to condense things down a bit after removing emojis and the === from the intro i also made the selection options more in the style of a terminal. with [] around the options
     echo 'Select:'
     printf "%s\n" '[r]ock' '[p]aper' '[s]cissors' '[q]uit'
     read -r -p 'Your choice: ' player_input
 
     player_input=${player_input,,}
-
+#i made sure to edit the original script to include the changes to the option select
     case $player_input in
         r | rock)
             player_index=0
@@ -48,7 +45,7 @@ while true; do
 
     printf 'Your Choice: %s\n' "${choices[player_index]}"
     printf 'My Choice: %s\n' "${choices[computer_index]}"
-
+#I edited the text to seem more personal with I and You in the wording to make it feel like your playing against someone and not just 1s and 0s
     # Player Wins
     if (( (player_index == 0 && computer_index == 2) || \
         (player_index == 1 && computer_index == 0) || \
@@ -70,7 +67,7 @@ echo "Game is finished!"
 
 printf "Player Score: %s\nComputer Score: %s\nTies: %s\n" \
     "$player_score" "$computer_score" "$tie_score"
-
+#tweaked the messaging for a more personal feel. added some slight taunting in the case of a computer winning to make the player want another round.
 if [[ player_score -gt computer_score ]]; then
     echo "Dangit you won!"
 elif [[ computer_score -gt player_score ]]; then
