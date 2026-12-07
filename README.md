@@ -1,2 +1,5 @@
 # rockpaperscissorCSMscript
 Half blindly reading code that makes me wish i was using python instead.
+
+Ok so lets break this file down. I took my time to copy down and understand the script that was talked about in class then posted to the github. I tried to make minor tweaks and changes to the script but it was a bit difficult. My overall goal was to make the content more dense and less emojis. Shell scripts run on linux and linux is often ran on many small computers and laptops to be resource effecient. because of that i wanted to attempt to take the same idea but make it a more screen space friendly idea incase your working with a laptop with poor resolution or screen size.
+for further comments i will be adding in comments into the shell script right after i finish making this sad readme
